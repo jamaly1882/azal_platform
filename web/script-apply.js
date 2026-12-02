@@ -10,13 +10,13 @@ if (frame && warning) {
     loaded = true;
     warning.hidden = true;
   });
-  // قد يبطئ KoboToolbox التحميل أو يحجب التضمين؛ نعرض بديلاً واضحاً بعد 15 ثانية.
+  // KoboToolbox may load slowly or block embedding; show a clear fallback after 15 seconds.
   setTimeout(() => {
     if (!loaded) warning.hidden = false;
   }, 15000);
 }
 
-// عند تضمين الصفحة داخل متصفح المنصة نُخفي الواجهة التعريفية ونُبقي الاستمارة.
+// When embedded inside the platform browser, hide the introductory UI and keep only the form.
 try {
   if (window.self !== window.top) {
     document.body.classList.add('embedded');

@@ -1,11 +1,11 @@
 {
-    "name": "azal_platform",
-    "short_name": "azal_platform",
+    "name": "Azal Soft - Digital Solutions",
+    "short_name": "Azal Soft",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#081a2c",
+    "theme_color": "#081a2c",
+    "description": "Azal Soft designs and builds digital platforms that create lasting impact in Yemen.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

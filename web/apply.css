@@ -1,4 +1,4 @@
-/* Apply page — استمارة مسرّعة وثبة داخل موقع أزال سوفت */
+/* Wathba Accelerator application page */
 
 .apply-page .site-header{position:sticky;top:0;box-shadow:0 1px 0 var(--line);z-index:30}
 
@@ -32,7 +32,7 @@
 .frame-dots i{width:8px;height:8px;border-radius:50%;background:#d3dee0;display:block}
 .frame-dots i:first-child{background:#25c4d0}
 .frame-title{font-size:11px;font-weight:600;color:#3c5a68}
-.frame-external{margin-right:auto;font-size:11px;font-weight:700;color:#0aa3b1;white-space:nowrap}
+.frame-external{margin-left:auto;font-size:11px;font-weight:700;color:#0aa3b1;white-space:nowrap}
 .frame-external:hover{color:#078795}
 .apply-frame{display:block;width:100%;height:clamp(680px,82vh,1080px);border:0;background:#fff}
 .apply-fallback{padding:22px;font-size:13px;line-height:2;color:#7c8d96;margin:0}
@@ -56,7 +56,7 @@
   .frame-external{margin-right:0}
 }
 
-/* Embedded mode: يظهر إطار الاستمارة فقط عند تضمين الصفحة */
+/* Embedded mode: show only the application form when embedded. */
 .embedded{background:#fff}
 .embedded .apply-form-section{padding:0}
 .embedded .apply-form-section>.container{width:100%;max-width:none}
@@ -71,3 +71,12 @@
 .apply-steps-inner b{width:20px;height:20px;border-radius:50%;background:#0fabb9;color:#fff;display:grid;place-items:center;font:700 10px Arial}
 .embedded .apply-steps{display:none}
 @media(max-width:760px){.apply-steps-inner{padding:12px 0}}
+
+/* English LTR refinements */
+.apply-page{direction:ltr;text-align:left}
+.apply-hero h1{line-height:1.18;letter-spacing:-1.6px}
+.apply-hero-copy p{line-height:1.85}
+.apply-form-header p{line-height:1.8}
+.apply-facts small{line-height:1.75}
+.apply-note{line-height:1.85}
+.apply-form-meta{letter-spacing:.3px}
