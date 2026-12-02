@@ -1,38 +1,38 @@
-# أزال سوفت
+# Azal Soft
 
-موقع تعريفي عربي متجاوب لشركة أزال سوفت للحلول الرقمية، يعرض خدمات الشركة ومشاريعها. الموقع موجود في مجلد `web` ويعمل كصفحات ثابتة دون الحاجة إلى Flutter أو خادم خلفي.
+A responsive English website for Azal Soft digital solutions, presenting the company's services and projects. The site lives in the `web` directory and runs as static pages with no Flutter build or backend required.
 
-## التشغيل محلياً
+## Run locally
 
 ```sh
 python3 -m http.server 8000 --directory web
 ```
 
-ثم افتح `http://localhost:8000`. يمكن نشر محتويات مجلد `web` على أي استضافة للمواقع الثابتة.
+Then open `http://localhost:8000`. The contents of `web` can be deployed to any static hosting provider.
 
-نموذج التواصل ينسخ تفاصيل الرسالة فقط ولا يرسلها تلقائياً، ويعرض الموقع أرقام الهاتف للتواصل المباشر. لإتاحة إرسال الرسائل تلقائياً، يجب ربط النموذج بخدمة استقبال رسائل.
+The contact form only copies the message details; it does not send them automatically. The site also displays phone numbers for direct contact. To enable automatic email delivery, connect the form to a message-receiving service.
 
-## استمارة مسرّعة الأعمال وثبة
+## Wathba Accelerator application
 
-صفحة `web/apply.html` تعرض استمارة التقديم لمسرّعة الأعمال وثبة (الدفعة الثالثة) المقدمة من KoboToolbox مباشرة داخل الموقع:
+`web/apply.html` embeds the Wathba Business Accelerator (Cohort 3) application form provided through KoboToolbox:
 
-- النموذج الأصلي: <https://ee.kobotoolbox.org/x/BDS6feIf>
-- النسخة المدمجة المستخدمة داخل الصفحة: `https://ee.kobotoolbox.org/i/BDS6feIf`
+- Original form: <https://ee.kobotoolbox.org/x/BDS6feIf>
+- Embedded version used by the page: `https://ee.kobotoolbox.org/i/BDS6feIf`
 
-يصل رابط الصفحة من قسم "المسرّعة" في الصفحة الرئيسية، ومن القائمة الرئيسية ومن بطاقة المشاريع الجديدة. يُرسل النموذج البيانات إلى خوادم KoboToolbox الرسمية، ولا يخزّن موقع أزال سوفت أي بيانات من الاستمارة.
+The page is linked from the accelerator section on the home page, the main navigation, and the projects card. Form data is sent to the official KoboToolbox servers; the Azal Soft website does not store application data.
 
-عند حجب التضمين أو تعذّر تحميل الإطار، تعرض الصفحة بديلاً واضحاً برابط فتح الاستمارة في نافذة مستقلة. لضمان حفظ المسودة عند التعبئة داخل إطار مضمّن، يُفضّل استخدام زر الفتح في نافذة مستقلة.
+If embedding is blocked or the frame cannot load, the page shows a clear fallback link to open the form in a separate window. To preserve drafts while filling an embedded form, use the separate-window option.
 
-يبقى مشروع Flutter الأصلي في المستودع منفصلاً عن الموقع الثابت.
+The original Flutter project remains in the repository separately from the static website.
 
-## النشر على Firebase Hosting
+## Deploy to Firebase Hosting
 
-الموقع صفحات ثابتة جاهزة للنشر مباشرة من مجلد `web`، ولا يحتاج إلى تشغيل `flutter build web`. ملف `firebase.json` يحدد هذا المجلد كمصدر للنشر. تحقّق من استخدام مشروع Firebase مخصص للموقع قبل النشر، لأن النشر على موقع مستعمل سيستبدل محتواه الحالي.
+The site is ready to publish directly from `web`; no `flutter build web` step is required. `firebase.json` sets this directory as the hosting source. Confirm that you are using a Firebase project dedicated to the site before deploying, because deploying to an existing site replaces its current content.
 
-بعد تثبيت Firebase CLI وتسجيل الدخول إليه على جهازك، نفّذ:
+After installing the Firebase CLI and signing in, run:
 
 ```sh
 firebase deploy --only hosting --project PROJECT_ID
 ```
 
-استبدل `PROJECT_ID` بمعرّف مشروع Firebase المقصود. إذا كان المشروع يحتوي على عدة مواقع استضافة، يجب إعداد هدف استضافة للموقع المطلوب بدلاً من النشر على الموقع الافتراضي.
+Replace `PROJECT_ID` with the intended Firebase project ID. If the project contains multiple hosting sites, configure a hosting target for the intended site instead of deploying to the default site.
